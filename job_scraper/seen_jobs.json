@@ -3945,6 +3945,24 @@
       "fit": "low",
       "status": "skipped",
       "portal": "websearch-fallback"
+    },
+    "maptiler-head-of-design-remote-europe": {
+      "title": "Head of Design (Maps Platform) — newly created role, design leadership scope; full JD unverified, WebFetch blocked by network policy this run",
+      "company": "MapTiler",
+      "url": "https://weworkremotely.com/remote-jobs/maptiler-head-of-design-maps-platform-remote-in-europe",
+      "first_seen": "2026-12-02",
+      "fit": "medium",
+      "status": "new",
+      "portal": "websearch-fallback"
+    },
+    "easyship-senior-product-manager-finance": {
+      "title": "Senior Product Manager - Finance (non-design role)",
+      "company": "Easyship",
+      "url": "https://to.indeed.com/aa8by2lprjtj",
+      "first_seen": "2026-12-02",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "indeed-mcp"
     }
   }
 }
