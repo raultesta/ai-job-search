@@ -3963,6 +3963,42 @@
       "fit": "low",
       "status": "skipped",
       "portal": "indeed-mcp"
+    },
+    "1inch-product-designer-defi": {
+      "title": "Product Designer (DeFi/crypto-tagged listing)",
+      "company": "1inch",
+      "url": "https://www.resumonk.com/remote-jobs/product-designer-1inch-38022",
+      "first_seen": "2026-12-03",
+      "fit": "high",
+      "status": "new",
+      "portal": "websearch-fallback"
+    },
+    "kittl-head-of-design": {
+      "title": "Head of Design — United States-Remote only (excludes Portugal-based candidate)",
+      "company": "Kittl",
+      "url": "https://www.remoterocketship.com/company/kittl/jobs/head-of-design-new-york-remote-united-states",
+      "first_seen": "2026-12-03",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch-fallback"
+    },
+    "mailerlite-head-of-design": {
+      "title": "Head of Design — remote-first company (ATS check blocked by network policy this run, confirm eligibility before applying)",
+      "company": "MailerLite",
+      "url": "https://weworkremotely.com/listings/mailerlite-head-of-design",
+      "first_seen": "2026-12-03",
+      "fit": "high",
+      "status": "new",
+      "portal": "websearch-fallback"
+    },
+    "axiom-recruit-senior-product-designer-web3": {
+      "title": "Senior Product Designer (requires Web3 experience) — agency-mediated (Axiom Recruit), end client undisclosed, remote Europe or LATAM per listing; ATS check blocked by network policy this run",
+      "company": "Axiom Recruit (recruiting agency, end client undisclosed)",
+      "url": "https://arc.dev/remote-jobs/j/axiom-recruit-senior-product-designer-nfktk67cv3",
+      "first_seen": "2026-12-03",
+      "fit": "medium",
+      "status": "new",
+      "portal": "websearch-fallback"
     }
   }
 }
