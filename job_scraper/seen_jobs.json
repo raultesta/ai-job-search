@@ -3999,6 +3999,78 @@
       "fit": "medium",
       "status": "new",
       "portal": "websearch-fallback"
+    },
+    "veeva-systems-lead-link-key-people": {
+      "title": "Lead - Link Key People (Remote)",
+      "company": "Veeva Systems",
+      "url": "https://to.indeed.com/aaq68j9dnj4g",
+      "fit": "low",
+      "status": "new",
+      "portal": "indeed-mcp",
+      "first_seen": "2026-12-04"
+    },
+    "idera-senior-marketing-manager-apilayer-filestack": {
+      "title": "Senior Marketing Manager - APILayer / Filestack",
+      "company": "Idera, Inc.",
+      "url": "https://to.indeed.com/aazpq2ymv8ds",
+      "fit": "low",
+      "status": "new",
+      "portal": "indeed-mcp",
+      "first_seen": "2026-12-04"
+    },
+    "kast-head-of-design-closed": {
+      "title": "Head of Design (no longer accepting applications)",
+      "company": "KAST",
+      "url": "https://jobs.solana.com/companies/kast-2-ea67dfad-ab09-48d0-81ed-001a66156d05/jobs/55071861-head-of-design",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch",
+      "first_seen": "2026-12-04"
+    },
+    "divinetalent-web3-head-of-design-remote-amer": {
+      "title": "Web3 Head of Design (Remote-AMER, location-restricted)",
+      "company": "Divine Talent (agency listing)",
+      "url": "https://www.careers-page.com/divinetalent/job/L439WY95",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch",
+      "first_seen": "2026-12-04"
+    },
+    "contrastux-product-designer-design-systems-freelance-stale": {
+      "title": "Product Designer, Design Systems (freelance, Remote EU, stale posting ~Feb 2026)",
+      "company": "ContrastUX",
+      "url": "https://arc.dev/remote-jobs/j/contrastux-product-designer-design-systems-o38vj4tooi",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch",
+      "first_seen": "2026-12-04"
+    },
+    "remote-staff-product-designer-design-systems-emea": {
+      "title": "Staff Product Designer, Design Systems (EMEA)",
+      "company": "Remote",
+      "url": "https://job-boards.greenhouse.io/remotecom/jobs/6569943003",
+      "fit": "medium",
+      "status": "new",
+      "portal": "websearch",
+      "first_seen": "2026-12-04"
+    },
+    "jobgether-wearedevelopers-product-designer-design-systems": {
+      "title": "Product Designer, Design Systems (employer unclear, agency-listed)",
+      "company": "Jobgether (listing, employer not named)",
+      "url": "https://www.wearedevelopers.com/en/jobs/ext/5906672/product-designer-design-systems",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch",
+      "first_seen": "2026-12-04"
+    },
+    "remotive-generic-product-designer-6620783": {
+      "title": "Product Designer (generic listing, insufficient detail)",
+      "company": "Unknown (remotive listing)",
+      "url": "https://remotive.com/remote/jobs/design/product-designer-6620783",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch",
+      "first_seen": "2026-12-04"
     }
   }
 }
