@@ -4071,6 +4071,56 @@
       "status": "new",
       "portal": "websearch",
       "first_seen": "2026-12-04"
+    },
+    "great-little-trading-co-product-designer": {
+      "title": "Product Designer",
+      "company": "Great Little Trading Co",
+      "url": "https://to.indeed.com/aal9fz4jztgt",
+      "first_seen": "2026-12-05",
+      "fit": "low",
+      "status": "new",
+      "portal": "indeed-mcp",
+      "note": "Physical/CAD furniture & toy product design (3D CAD, Fusion 360, manufacturing) — not digital UX/product design; skills mismatch despite 'Product Designer' title and Remote/UK tag."
+    },
+    "1komma5-senior-product-designer": {
+      "title": "(Senior) Product Designer (m/f/d)",
+      "company": "1KOMMA5°",
+      "url": "https://to.indeed.com/aahyqfkbvmmr",
+      "first_seen": "2026-12-05",
+      "fit": "low",
+      "status": "new",
+      "portal": "indeed-mcp",
+      "note": "Posting states 'You work remotely (Germany-wide)' — remote eligibility restricted to Germany residency, not worldwide/EU; otherwise a strong AI-native climate-tech fit."
+    },
+    "onecareer-gmbh-senior-product-designer-ux": {
+      "title": "Senior Product Designer (UX) (m/w/d)",
+      "company": "OneCareer GmbH",
+      "url": "https://to.indeed.com/aalglsf4vtx7",
+      "first_seen": "2026-12-05",
+      "fit": "low",
+      "status": "new",
+      "portal": "indeed-mcp",
+      "note": "⚠ Language Gate: posting entirely in German and requires 'Sehr gute Deutschkenntnisse' (fluent German, undeclared language) — overrides otherwise strong AI-tooling (Claude) fit per CLAUDE.md Languages table."
+    },
+    "rendair-product-designer": {
+      "title": "Product Designer",
+      "company": "Rendair",
+      "url": "https://rendair.ai/careers/product-designer",
+      "first_seen": "2026-12-05",
+      "fit": "medium",
+      "status": "new",
+      "portal": "websearch",
+      "note": "AI-native visualization platform for architects/interior designers (small remote team incl. AI research). Company's own careers page lists role as Remote/Full-time; a third-party (Arc.dev) profile conflicts and lists the company as Hybrid — remote eligibility not independently verified this run (ATS/WebFetch blocked by network policy)."
+    },
+    "assemble-lead-product-designer": {
+      "title": "Lead Product Designer",
+      "company": "Assemble",
+      "url": "https://weworkremotely.com/listings/assemble-lead-product-designer",
+      "first_seen": "2026-12-05",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch",
+      "note": "AI healthcare-admin platform, first dedicated Product Designer hire. Conflicting location signals across mirrors: WeWorkRemotely/RemoteJobs.org list it as worldwide-remote, but multiple BuiltIn mirrors say 'Hiring Remotely in United States' — treated conservatively as US-restricted; could not verify via ATS (network policy blocked WebFetch this run)."
     }
   }
 }
