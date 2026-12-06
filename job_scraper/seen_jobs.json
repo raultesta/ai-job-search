@@ -4121,6 +4121,86 @@
       "status": "new",
       "portal": "websearch",
       "note": "AI healthcare-admin platform, first dedicated Product Designer hire. Conflicting location signals across mirrors: WeWorkRemotely/RemoteJobs.org list it as worldwide-remote, but multiple BuiltIn mirrors say 'Hiring Remotely in United States' — treated conservatively as US-restricted; could not verify via ATS (network policy blocked WebFetch this run)."
+    },
+    "eneba-ai-native-product-designer-builder": {
+      "title": "AI-native Product Designer/Builder",
+      "company": "Eneba",
+      "url": "https://remotive.com/remote/jobs/design/ai-native-product-designer-builder-5552012",
+      "first_seen": "2026-12-06",
+      "fit": "high",
+      "status": "new",
+      "portal": "websearch",
+      "note": "Gaming/digital-marketplace company. Role centers on using AI for research synthesis, accelerating prototyping cycles, and producing engineer-ready handoff specs — strong overlap with candidate's AI-assisted prototyping workflow (Claude Code/Lovable/Figma Make). No distinct employer-ATS (Lever) posting found under this exact title — Eneba's own Lever board only lists separate general 'Product Designer' reqs; resolved to the Remotive mirror since it is a real posting detail page, not a fragment link. Country eligibility unverified (WebFetch to lever.co/greenhouse/ashby blocked by network policy this run, same as prior runs)."
+    },
+    "defuselabs-senior-product-designer-full-stack": {
+      "title": "Senior Product Designer (Full-Stack)",
+      "company": "Defuse Labs",
+      "url": "https://job-boards.eu.greenhouse.io/defuselabs/jobs/5006187101",
+      "first_seen": "2026-12-06",
+      "fit": "high",
+      "status": "new",
+      "portal": "websearch",
+      "note": "Builds NEAR Intents, a universal transaction layer for the 'AI economy' — direct overlap with candidate's DeFi/multi-chain transaction-flow design work and AI-native angle. Company's own Greenhouse posting lists location as Global - Remote; a BuiltIn mirror conflicts ('Hiring Remotely in United States'). ATS check blocked by network policy this run (WebFetch to greenhouse.io hosts refused — DNS/allowlist block, not a site-specific issue)."
+    },
+    "0glabs-ux-ui-designer-ai-application": {
+      "title": "UX/UI Designer — AI Application",
+      "company": "0G Labs",
+      "url": "https://builtin.com/job/ux-ui-designer-ai-application/9077433",
+      "first_seen": "2026-12-06",
+      "fit": "medium",
+      "status": "new",
+      "portal": "websearch",
+      "note": "Self-described 'largest AI Layer 1 blockchain' — AI-native + Web3 blend matches candidate's AI-assisted prototyping and DeFi/Web3 design background (chatbots, agent interfaces, LLM-powered feature design; listing says no blockchain experience required). Posted identically across 7+ BuiltIn city mirrors (NYC, Chicago, Austin, Boston, LA, Colorado, SF) — mass-posting distribution signal, not an accusation. Location signals conflict: RemoteOK says 'probably worldwide', BuiltIn mirrors say 'Hiring Remotely in USA' — treated as medium pending verification (ATS check blocked by network policy this run)."
+    },
+    "momentranks-lead-product-designer-closed": {
+      "title": "Lead Product Designer (listing shows closed — 'no open positions' per Cryptojobslist)",
+      "company": "MomentRanks",
+      "url": "https://remoteok.com/remote-designer+nft-jobs",
+      "first_seen": "2026-12-06",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch",
+      "note": "NFT-community web3 role surfaced by multiple aggregators, but Cryptojobslist's own MomentRanks company page lists it under past/closed jobs with 'No open positions at MomentRanks right now.' Excluded per Rule 4 (open positions only)."
+    },
+    "processstreet-head-of-design-unconfirmed": {
+      "title": "Head of Design (no current date shown; not listed on company's own Greenhouse board in this run)",
+      "company": "Process Street",
+      "url": "https://remoteok.com/remote-jobs/108581-remote-head-of-design-process-street",
+      "first_seen": "2026-12-06",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch",
+      "note": "Only surfaces via a dateless RemoteOK listing; Process Street's current Greenhouse openings did not show a Head of Design req in this run's search results. Treated as likely stale/closed pending confirmation."
+    },
+    "automattic-head-of-design-unconfirmed": {
+      "title": "Head of Design (no 2026 posting confirmed)",
+      "company": "Automattic",
+      "url": "https://remoteok.io/remote-jobs/16893-remote-head-of-design-automattic",
+      "first_seen": "2026-12-06",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch",
+      "note": "Only match is an older RemoteOK listing with no visible posting date; company's current open design roles found this run are Senior Product Designer / Brand Design Lead, not Head of Design. Treated as likely stale/closed pending confirmation."
+    },
+    "brooklinen-vp-creative-director": {
+      "title": "VP Creative Director",
+      "company": "Brooklinen",
+      "url": "https://remoteok.com/remote-design+director-jobs",
+      "first_seen": "2026-12-06",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch",
+      "note": "Brand/creative direction (design + copy team) for a home-goods e-commerce brand, not product/UX design leadership — domain and role-type mismatch against candidate's product design track."
+    },
+    "aegconsulting-product-designer-arc": {
+      "title": "Product Designer (thin/templated listing)",
+      "company": "AEG Consulting",
+      "url": "https://arc.dev/remote-jobs/j/aeg-consulting-product-designer-mliomdmt4k",
+      "first_seen": "2026-12-06",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch",
+      "note": "Vague scope ('helps shape the visual language of a new product category'), inconsistent compensation fields (hourly pay + 8-hour shift tag alongside a 'permanent role' label), generic tool list — reads as a templated/low-quality Arc.dev listing rather than a genuine single posting."
     }
   }
 }
