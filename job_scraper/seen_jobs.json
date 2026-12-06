@@ -4201,6 +4201,24 @@
       "status": "skipped",
       "portal": "websearch",
       "note": "Vague scope ('helps shape the visual language of a new product category'), inconsistent compensation fields (hourly pay + 8-hour shift tag alongside a 'permanent role' label), generic tool list — reads as a templated/low-quality Arc.dev listing rather than a genuine single posting."
+    },
+    "secfix-senior-product-designer": {
+      "title": "Senior Product Designer",
+      "company": "Secfix",
+      "url": "https://www.workingnomads.com/jobs/senior-product-designer-secfix",
+      "first_seen": "2026-12-06",
+      "fit": "medium",
+      "status": "new",
+      "portal": "websearch-fallback"
+    },
+    "kimchi-senior-product-designer": {
+      "title": "Senior Product Designer",
+      "company": "Kimchi",
+      "url": "https://ixdf.org/jobs/senior-product-designer-kimchi-europe-remote",
+      "first_seen": "2026-12-06",
+      "fit": "medium",
+      "status": "new",
+      "portal": "websearch-fallback"
     }
   }
 }
