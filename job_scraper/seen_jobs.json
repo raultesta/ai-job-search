@@ -4219,6 +4219,46 @@
       "fit": "medium",
       "status": "new",
       "portal": "websearch-fallback"
+    },
+    "peratera-lead-product-designer-ui-ux-payments": {
+      "title": "Lead Product Designer, UI/UX (Payments)",
+      "company": "Peratera",
+      "url": "https://arc.dev/remote-jobs/j/peratera-lead-product-designer-ui-ux-p8wgwn43v0",
+      "first_seen": "2026-12-07",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch-fallback",
+      "note": "7+ years product design experience, payments focus - remote scope and company legitimacy unverified; WebFetch to arc.dev blocked by this session's network policy (DNS resolution fails for most external hosts this run, same recurring limitation noted on 2026-11-24/25 entries)."
+    },
+    "contrastux-product-design-builder-freelance": {
+      "title": "Product Design Builder (freelance/contract)",
+      "company": "Contrast UX",
+      "url": "https://dribbble.com/jobs/311231-Product-Design-Builder",
+      "first_seen": "2026-12-07",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch-fallback",
+      "note": "Freelance/contract engagement, not a full-time role - candidate profile targets full-time Lead/Head of Design positions. Remote scope unverified, WebFetch blocked by network policy."
+    },
+    "aimglobaltalent-product-designer-ai-tools": {
+      "title": "Product Designer (AI-native tooling: Claude, Codex, Figma Make)",
+      "company": "AIM Global Talent",
+      "url": "https://arc.dev/remote-jobs/j/aim-global-talent-product-designer-p6uh8u8jmv",
+      "first_seen": "2026-12-07",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch-fallback",
+      "note": "Posted via a staffing/recruiting agency listing - end client and remote eligibility unverified; WebFetch to arc.dev blocked by network policy."
+    },
+    "braveachievers-senior-ux-product-designer-ai-projects": {
+      "title": "Senior UX/Product Designer (AI-Projects)",
+      "company": "BraveAchievers",
+      "url": "https://domains.recooty.com/commission/senior-uxproduct-designer-ai-projects-co101",
+      "first_seen": "2026-12-07",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch-fallback",
+      "note": "Listing URL path suggests a commission-based arrangement rather than a standard salaried role - treat with caution. Remote scope and compensation structure unverified, WebFetch blocked by network policy."
     }
   }
 }
