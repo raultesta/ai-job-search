@@ -4259,6 +4259,24 @@
       "status": "skipped",
       "portal": "websearch-fallback",
       "note": "Listing URL path suggests a commission-based arrangement rather than a standard salaried role - treat with caution. Remote scope and compensation structure unverified, WebFetch blocked by network policy."
+    },
+    "associated-nerd-global-product-designer": {
+      "title": "Global Product Designer — hybrid (1 day/week on-site, Granja Viana, São Paulo, Brazil); fails remote-only deal-breaker",
+      "company": "Associated Nerd",
+      "url": "https://arc.dev/remote-jobs/j/associated-nerd-global-product-designer-ptsw19bvia",
+      "first_seen": "2026-12-08",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch-fallback"
+    },
+    "lightsprint-founding-product-designer": {
+      "title": "Founding Product Designer (YC P26) — requires React/TypeScript code prototyping + AI build-tool fluency; listing closed/no longer accepting applications per 645 Ventures board",
+      "company": "Lightsprint",
+      "url": "https://jobs.645ventures.com/companies/lightsprint/jobs/89348220-founding-product-designer",
+      "first_seen": "2026-12-08",
+      "fit": "medium",
+      "status": "skipped",
+      "portal": "websearch-fallback"
     }
   }
 }
