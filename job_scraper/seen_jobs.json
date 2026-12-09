@@ -4277,6 +4277,24 @@
       "fit": "medium",
       "status": "skipped",
       "portal": "websearch-fallback"
+    },
+    "fin-head-of-design": {
+      "title": "Head of Design",
+      "company": "Fin",
+      "url": "https://jobs.solana.com/companies/fin-2-b3fb2a58-d799-4aac-a7c1-c0a9f10ba284/jobs/88233506-head-of-design",
+      "first_seen": "2026-12-09",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch"
+    },
+    "evilmartians-product-designer": {
+      "title": "Product Designer",
+      "company": "Evil Martians",
+      "url": "https://evilmartians.com/careers/product-designer",
+      "first_seen": "2026-12-09",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch"
     }
   }
 }
