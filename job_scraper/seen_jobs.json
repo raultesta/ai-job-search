@@ -4295,6 +4295,15 @@
       "fit": "low",
       "status": "new",
       "portal": "websearch"
+    },
+    "zup-innovation-product-designer-ux": {
+      "title": "Product Designer - UX (likely Brazil-residency restricted; ATS verification blocked by network policy this run)",
+      "company": "Zup Innovation",
+      "url": "https://job-boards.greenhouse.io/zupinnovation/jobs/7524581003",
+      "first_seen": "2026-12-12",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch"
     }
   }
 }
