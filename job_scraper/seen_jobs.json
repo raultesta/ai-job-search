@@ -4304,6 +4304,33 @@
       "fit": "low",
       "status": "skipped",
       "portal": "websearch"
+    },
+    "nexus-senior-product-designer-beincrypto": {
+      "title": "Senior Product Designer — company identity unconfirmed (generic \"Nexus\" name, Web3/financial-infrastructure focus per aggregator snippet only); WebFetch/ATS verification blocked by network policy this run",
+      "company": "Nexus",
+      "url": "https://beincrypto.com/jobs/p/senior-product-designer-nexus",
+      "first_seen": "2026-12-13",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "walletconnect-sr-product-designer": {
+      "title": "Sr Product Designer — conflicting aggregator data (some list East Coast US/UK/Portugal remote at 01k-37k, others show closed/stale postings from 2024, one shows Stockholm-based); WebFetch/ATS verification blocked by network policy this run, could not confirm currently open or true eligibility",
+      "company": "WalletConnect",
+      "url": "https://web3.career/sr-product-designer-walletconnect/72749",
+      "first_seen": "2026-12-13",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "blockstream-senior-product-designer": {
+      "title": "Senior Product Designer — conflicting/stale aggregator data (Remote USA, Remote Canada/UK, and a closed Berlin posting all appear for this title); WebFetch/ATS verification blocked by network policy this run, could not confirm currently open or true eligibility",
+      "company": "Blockstream",
+      "url": "https://jobs.dcg.co/companies/blockstream/jobs/64813934-senior-product-designer",
+      "first_seen": "2026-12-13",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch"
     }
   }
 }
