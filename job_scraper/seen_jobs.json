@@ -4331,6 +4331,33 @@
       "fit": "low",
       "status": "skipped",
       "portal": "websearch"
+    },
+    "mesh-head-of-design": {
+      "title": "Head of Design — aggregators conflict (some show Remote-US $229K-300K, others show San Francisco on-site/hybrid on Mesh's own Greenhouse board); ATS verification blocked by network policy this run",
+      "company": "Mesh",
+      "url": "https://job-boards.greenhouse.io/mesh/jobs/5385601008",
+      "first_seen": "2026-12-14",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "layerzerolabs-product-designer": {
+      "title": "Product Designer — LayerZero's own Greenhouse board lists this as Vancouver-based (likely in-office/hybrid, excluded by remote-only deal-breaker); a separate aggregator-only listing claims Remote but could not be verified, ATS verification blocked by network policy this run",
+      "company": "LayerZero Labs",
+      "url": "https://job-boards.greenhouse.io/layerzerolabs/jobs/5664407004",
+      "first_seen": "2026-12-14",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "questbook-product-designer": {
+      "title": "Product Designer — most recent dated posting found is from 2024 (outside 14-day window); no evidence of a currently open role",
+      "company": "Questbook",
+      "url": "https://jobs.dragonfly.xyz/companies/questbook-2/jobs/40780031-product-designer-questbook",
+      "first_seen": "2026-12-14",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch"
     }
   }
 }
