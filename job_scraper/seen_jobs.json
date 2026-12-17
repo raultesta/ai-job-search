@@ -4358,6 +4358,24 @@
       "fit": "low",
       "status": "skipped",
       "portal": "websearch"
+    },
+    "https://dynamitejobs.com/company/woonetwork/remote-job/head-of-design": {
+      "title": "Head of Design",
+      "company": "Woo Network",
+      "url": "https://dynamitejobs.com/company/woonetwork/remote-job/head-of-design",
+      "first_seen": "2026-12-17",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "https://jobs.lever.co/sevenseas.capital/367261cd-57a0-4c8b-8b49-8764079f5c2b": {
+      "title": "Design Lead (brand, marketing & product; crypto/fintech a plus) — remote eligibility unconfirmed, ATS fetch blocked by session network policy this run",
+      "company": "Seven Seas Capital",
+      "url": "https://jobs.lever.co/sevenseas.capital/367261cd-57a0-4c8b-8b49-8764079f5c2b",
+      "first_seen": "2026-12-17",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch"
     }
   }
 }
