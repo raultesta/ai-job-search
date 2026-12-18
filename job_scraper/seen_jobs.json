@@ -4376,6 +4376,36 @@
       "fit": "low",
       "status": "new",
       "portal": "websearch"
+    },
+    "sunbit-principal-product-designer": {
+      "title": "Principal Product Designer",
+      "company": "Sunbit",
+      "url": "https://www.workingnomads.com/jobs/principal-product-designer-sunbit",
+      "first_seen": "2026-12-18",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch",
+      "note": "US-focused BNPL fintech; remote eligibility unverified this run (WebFetch/ATS check blocked by this session network policy)"
+    },
+    "greendot-ux-designer": {
+      "title": "UX Designer",
+      "company": "Green Dot Corporation",
+      "url": "https://remote.co/job/remote-ux-designer-4",
+      "first_seen": "2026-12-18",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch",
+      "note": "US bank holding company; remote eligibility unverified this run (WebFetch/ATS check blocked by this session network policy)"
+    },
+    "suppli-product-designer-us-only": {
+      "title": "Product Designer (AI-native)",
+      "company": "Suppli",
+      "url": "https://www.builtinseattle.com/job/product-designer/12269758",
+      "first_seen": "2026-12-18",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch",
+      "note": "US hiring only per Built In Seattle listing ($160K-$200K)"
     }
   }
 }
