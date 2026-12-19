@@ -4406,6 +4406,294 @@
       "status": "skipped",
       "portal": "websearch",
       "note": "US hiring only per Built In Seattle listing ($160K-$200K)"
+    },
+    "wellfound-senior-product-designer-web3-2909670": {
+      "title": "Senior Product Designer (requires Web3 experience)",
+      "company": "Unknown (early-stage, Wellfound listing)",
+      "url": "https://wellfound.com/jobs/2909670-senior-product-designer-requires-web3-experience",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch"
+    },
+    "aztratech-senior-web3-ui-ux-designer": {
+      "title": "Senior Web3 UI/UX Designer",
+      "company": "Aztratech",
+      "url": "https://arc.dev/remote-jobs/j/aztratech-senior-web3-ui-ux-designer-mdgted4gl6",
+      "first_seen": "2026-12-19",
+      "fit": "medium",
+      "status": "new",
+      "portal": "websearch"
+    },
+    "lume-user-experience-designer": {
+      "title": "User Experience Designer",
+      "company": "Lume",
+      "url": "https://arc.dev/remote-jobs/j/lume-user-experience-designer-mdgwj1rc19",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch"
+    },
+    "albertbow-senior-ux-ui-designer": {
+      "title": "Senior UX/UI Designer",
+      "company": "Albert Bow",
+      "url": "https://arc.dev/remote-jobs/j/albert-bow-senior-ux-ui-designer-n00efa4j9g",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch"
+    },
+    "albertbow-ux-ui-designer": {
+      "title": "UX/UI Designer",
+      "company": "Albert Bow",
+      "url": "https://arc.dev/remote-jobs/j/albert-bow-ux-ui-designer-mdgwl6ulkk",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch"
+    },
+    "workshub-ux-ui-designer-web3-metaverse": {
+      "title": "UX/UI Designer / Web3 Metaverse Project",
+      "company": "Unknown (Works Hub listing)",
+      "url": "https://remote.works-hub.com/jobs/remote-ux-slash-ui-designer-slash-web3-metaverse-project-ec3",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch"
+    },
+    "motionrecruitment-staff-product-designer-payments": {
+      "title": "Staff Product Designer, Payments (Remote)",
+      "company": "Unknown (Motion Recruitment agency listing)",
+      "url": "https://motionrecruitment.com/tech-jobs/new-york/direct-hire/staff-product-designer-payments-remote/893115",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch"
+    },
+    "spaceexecutive-senior-product-designer-defi-dex": {
+      "title": "Senior Product Designer (DeFi/DEX, crypto experience required)",
+      "company": "Unknown (via Space Executive recruiting agency)",
+      "url": "https://arc.dev/remote-jobs/j/space-executive-senior-product-designer-remote-crypto-experience-is-needed-for-a-top-project-defi-dex-up-to-200k-ofapxupd02",
+      "first_seen": "2026-12-19",
+      "fit": "high",
+      "status": "new",
+      "portal": "websearch"
+    },
+    "resumonk-serotonin-lead-product-designer-ui-ux": {
+      "title": "Lead Product Designer, UI/UX",
+      "company": "Serotonin",
+      "url": "https://www.resumonk.com/remote-jobs/lead-product-designer-ui-ux-serotonin-29739",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch"
+    },
+    "safeguardglobal-head-of-design": {
+      "title": "Head of Design",
+      "company": "Safeguard Global",
+      "url": "https://jobs.mmc.vc/companies/safeguard-global/jobs/37595571-head-of-design",
+      "first_seen": "2026-12-19",
+      "fit": "medium",
+      "status": "new",
+      "portal": "websearch"
+    },
+    "kindred-head-of-product-design": {
+      "title": "Head of Product Design",
+      "company": "Kindred",
+      "url": "https://remotive.com/remote/jobs/design/head-of-product-design-5395402",
+      "first_seen": "2026-12-19",
+      "fit": "medium",
+      "status": "new",
+      "portal": "websearch"
+    },
+    "medvidihealth-head-of-product-design-5297870": {
+      "title": "Head of Product Design",
+      "company": "MEDvidi Health",
+      "url": "https://remotive.com/remote/jobs/design/head-of-product-design-5297870",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "websearch"
+    },
+    "hotmart-senior-product-designer-ai-driven": {
+      "title": "Senior Product Designer | AI-Driven",
+      "company": "Hotmart",
+      "url": "https://hotmart.com/pt-br/trabalhe-conosco/vagas/4967902101",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "malwarebytes-product-manager-platform-growth": {
+      "title": "Product Manager, Platform Growth",
+      "company": "Malwarebytes",
+      "url": "https://to.indeed.com/aahfh66gbrtr",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "indeed-mcp"
+    },
+    "nuitee-senior-product-engineer": {
+      "title": "Senior Product Engineer",
+      "company": "Nuitée",
+      "url": "https://to.indeed.com/aangh9vxlxpd",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "indeed-mcp"
+    },
+    "nuitee-lead-frontend-engineer-whitelabel": {
+      "title": "Lead Front-End Engineer, Whitelabel",
+      "company": "Nuitée",
+      "url": "https://to.indeed.com/aadj9vz2bm2g",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "indeed-mcp"
+    },
+    "arrise-senior-bi-analyst": {
+      "title": "Senior BI Analyst",
+      "company": "Arrise",
+      "url": "https://to.indeed.com/aapmnyyyshgl",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "indeed-mcp"
+    },
+    "buynomics-senior-enterprise-account-executive": {
+      "title": "(Senior) Enterprise Account Executive (m/f/d)",
+      "company": "buynomics",
+      "url": "https://to.indeed.com/aaqt8grchzxr",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "indeed-mcp"
+    },
+    "leithengames-3d-miniature-sculptor-codirector": {
+      "title": "3D Miniature Sculptor - Co-Founder & Chief 3D Design Director (CDD)",
+      "company": "Leithen Games",
+      "url": "https://to.indeed.com/aaq97n6vljrl",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "indeed-mcp"
+    },
+    "olx-senior-product-manager-motors": {
+      "title": "Senior Product Manager - Motors",
+      "company": "OLX",
+      "url": "https://to.indeed.com/aakd24pvtg9q",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "indeed-mcp"
+    },
+    "olx-product-analytics-manager": {
+      "title": "Product Analytics Manager",
+      "company": "OLX",
+      "url": "https://to.indeed.com/aakns8y84dyj",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "indeed-mcp"
+    },
+    "1komma5-working-student-software-engineer-app-growth": {
+      "title": "Working Student Software Engineer - App Growth (m/f/d)",
+      "company": "1KOMMA5°",
+      "url": "https://to.indeed.com/aal8rsnwx228",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "new",
+      "portal": "indeed-mcp"
+    },
+    "ondofinance-product-designer-greenhouse-4323247009": {
+      "title": "Product Designer",
+      "company": "Ondo Finance",
+      "url": "https://job-boards.greenhouse.io/ondofinance/jobs/4323247009",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "ondofinance-senior-product-designer-dcg-73078660": {
+      "title": "Senior Product Designer",
+      "company": "Ondo Finance",
+      "url": "https://jobs.dcg.co/companies/ondo-finance/jobs/73078660-senior-product-designer",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "dourolabs-design-lead-remotefirstjobs-mirror": {
+      "title": "Design Lead",
+      "company": "Douro Labs",
+      "url": "https://remotefirstjobs.com/companies/douro-labs/jobs/design-lead-715783",
+      "first_seen": "2026-12-19",
+      "fit": "high",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "dourolabs-design-lead-cryptojobslist-mirror": {
+      "title": "Design Lead",
+      "company": "Douro Labs",
+      "url": "https://cryptojobslist.com/jobs/design-lead-usa-europe-north-america-south-usa-at-douro-labs",
+      "first_seen": "2026-12-19",
+      "fit": "high",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "deel-lead-product-designer-fintech-generalcatalyst-mirror": {
+      "title": "Lead Product Designer (Fintech)",
+      "company": "Deel",
+      "url": "https://jobs.generalcatalyst.com/companies/deel-2/jobs/74750570-lead-product-designer-fintech",
+      "first_seen": "2026-12-19",
+      "fit": "high",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "deel-lead-product-designer-fintech-jobgether-mirror2": {
+      "title": "Lead Product Designer (Fintech)",
+      "company": "Deel",
+      "url": "https://jobgether.com/offer/69e100fdc646310ee391365e-lead-product-designer-fintech",
+      "first_seen": "2026-12-19",
+      "fit": "high",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "veda-design-lead-blockchainassociation-mirror": {
+      "title": "Design Lead",
+      "company": "Veda",
+      "url": "https://jobs.theblockchainassociation.org/companies/veda/jobs/61090232-design-lead",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "nansen-senior-product-designer-web3career-mirror": {
+      "title": "Senior Product Designer",
+      "company": "Nansen",
+      "url": "https://web3.career/senior-product-designer-nansen/139808",
+      "first_seen": "2026-12-19",
+      "fit": "medium",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "socialdiscoverygroup-head-of-design-remotive-5749706": {
+      "title": "Head of Design",
+      "company": "Social Discovery Group",
+      "url": "https://remotive.com/remote/jobs/design/head-of-design-5749706",
+      "first_seen": "2026-12-19",
+      "fit": "medium",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "smartcontent-head-of-design-remotive-5673471": {
+      "title": "Head of Design",
+      "company": "Smart Content",
+      "url": "https://remotive.com/remote/jobs/design/head-of-design-5673471",
+      "first_seen": "2026-12-19",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch"
     }
   }
 }
