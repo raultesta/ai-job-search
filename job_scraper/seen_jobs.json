@@ -4694,6 +4694,15 @@
       "fit": "low",
       "status": "skipped",
       "portal": "websearch"
+    },
+    "cycloid-lead-product-designer-remote": {
+      "title": "Lead Product Designer - Remote (EU/UK) — platform-engineering/DevOps domain, not DeFi/AI-native; posting date conflicting across sources (Apr/Sep 2026) and remote-eligibility/ATS verification blocked by this session network policy (cycloid.jobs.personio.de unreachable) — excluded pending verification, not presented",
+      "company": "Cycloid",
+      "url": "https://cycloid.jobs.personio.de/job/2507666",
+      "first_seen": "2026-12-20",
+      "fit": "medium",
+      "status": "skipped",
+      "portal": "indeed-mcp"
     }
   }
 }
