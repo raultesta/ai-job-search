@@ -4703,6 +4703,24 @@
       "fit": "medium",
       "status": "skipped",
       "portal": "indeed-mcp"
+    },
+    "underdogio-lead-product-designer-crypto-financial-experience": {
+      "title": "Lead Product Designer, Crypto Financial Experience — DeFi/crypto-adjacent, Priority-1 category match ($175k-$200k listed); employer name not resolvable from the Underdog.io listing page itself, and remote-eligibility/ATS verification blocked by this session network policy (underdog.io unreachable — environment allowed_hosts is empty) — excluded pending verification, not presented",
+      "company": "Unknown (listed via Underdog.io)",
+      "url": "https://underdog.io/jobs/lead-product-designer",
+      "first_seen": "2026-12-21",
+      "fit": "medium",
+      "status": "skipped",
+      "portal": "websearch"
+    },
+    "constructorio-product-designer-ai-agent-tools": {
+      "title": "Product Designer: AI Agent Tools — AI-native design (Priority-2) match, but remote-eligibility/ATS verification blocked by this session network policy (apply.workable.com unreachable — environment allowed_hosts is empty) — excluded pending verification, not presented",
+      "company": "Constructor.io",
+      "url": "https://apply.workable.com/constructor-1/jobs/view/F52C283906.md",
+      "first_seen": "2026-12-21",
+      "fit": "medium",
+      "status": "skipped",
+      "portal": "websearch"
     }
   }
 }
