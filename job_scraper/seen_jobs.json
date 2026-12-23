@@ -4721,6 +4721,56 @@
       "fit": "medium",
       "status": "skipped",
       "portal": "websearch"
+    },
+    "xapobank-head-of-design-remote-work-from-anywhere": {
+      "title": "Head of Design (Remote - Work from Anywhere)",
+      "company": "Xapo Bank",
+      "url": "https://www.workingnomads.com/jobs/head-of-design-remote-work-from-anywhere-xapo-bank-1870018",
+      "first_seen": "2026-12-23",
+      "fit": "medium",
+      "status": "new",
+      "portal": "websearch",
+      "note": "Crypto/digital-asset bank, fully distributed team (50+ countries), 10+ years design exp / 4+ years Director-or-VP-level leadership sought. Remote eligibility and full requirements NOT verified this run - WebFetch to the posting/ATS was blocked by this session's network policy (proxy 403 on non-allowlisted hosts); only the WebSearch snippet could be read."
+    },
+    "dourolabs-design-lead-stale": {
+      "title": "Design Lead (distinct from previously-tracked Senior Product Designer posting)",
+      "company": "Douro Labs",
+      "url": "https://jobs.arbitrum.io/companies/douro-labs-2/jobs/68460728-design-lead",
+      "first_seen": "2026-12-23",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch",
+      "note": "Worldwide-remote DeFi design-leadership role, but aggregator snippet indicates the original posting closed ~2026-04-29 - stale, outside the 14-day window."
+    },
+    "kakegroup-product-designer-distinct-posting": {
+      "title": "Product Designer (distinct Lever req from previously-tracked Senior AI Product Designer)",
+      "company": "KAKE Group",
+      "url": "https://jobs.lever.co/kakegroup/ad86c14f-aeea-4d88-8a31-1cc3d8c416a1",
+      "first_seen": "2026-12-23",
+      "fit": "medium",
+      "status": "new",
+      "portal": "websearch",
+      "note": "Same employer previously assessed medium-fit for an AI-native design workflow (Senior AI Product Designer, different Lever req id). This req's exact title/scope/location could not be confirmed - WebFetch blocked by network policy this run."
+    },
+    "mercuryo-product-design-lead-spain-only": {
+      "title": "Product Design Lead",
+      "company": "Mercuryo",
+      "url": "https://jobgether.com/offer/69b34cb924d79271ee052c31-product-design-lead",
+      "first_seen": "2026-12-23",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch",
+      "note": "Crypto payments company, but listing says 'Hiring Remotely in Spain' - not worldwide/EU-open, location-excluded."
+    },
+    "constructor-product-designer-ai-agent-tools-spain-stale": {
+      "title": "Product Designer: AI Agent Tools (Remote)",
+      "company": "Constructor",
+      "url": "https://apply.workable.com/constructor-1/jobs/view/F52C283906.md",
+      "first_seen": "2026-12-23",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "websearch",
+      "note": "Remote-within-region; the Spain-remote variant found is dated March 2026 - stale, outside the 14-day window."
     }
   }
 }
