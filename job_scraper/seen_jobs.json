@@ -4771,6 +4771,78 @@
       "status": "skipped",
       "portal": "websearch",
       "note": "Remote-within-region; the Spain-remote variant found is dated March 2026 - stale, outside the 14-day window."
+    },
+    "smartcat-head-of-customer-engineering": {
+      "title": "Head of Customer Engineering",
+      "company": "smARTcat",
+      "url": "https://to.indeed.com/aafsrc6x72ll",
+      "first_seen": "2026-12-24",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "indeed-mcp"
+    },
+    "salsify-senior-swe-frontend": {
+      "title": "Senior Software Engineer - Frontend",
+      "company": "Salsify",
+      "url": "https://to.indeed.com/aav9kt2j742s",
+      "first_seen": "2026-12-24",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "indeed-mcp"
+    },
+    "feedzai-senior-swe-product": {
+      "title": "Senior Software Engineer - Product",
+      "company": "Feedzai",
+      "url": "https://to.indeed.com/aaxzlv8xcttv",
+      "first_seen": "2026-12-24",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "indeed-mcp"
+    },
+    "feedzai-engineering-manager-risk-experience": {
+      "title": "Engineering Manager - Risk Experience",
+      "company": "Feedzai",
+      "url": "https://to.indeed.com/aakgpnzt6n2f",
+      "first_seen": "2026-12-24",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "indeed-mcp"
+    },
+    "olx-senior-pm-purchase-experience-real-estate": {
+      "title": "Senior Product Manager - Purchase Experience (Real Estate)",
+      "company": "OLX",
+      "url": "https://to.indeed.com/aasc64xxvp7g",
+      "first_seen": "2026-12-24",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "indeed-mcp"
+    },
+    "emma-sleep-ux-design-intern": {
+      "title": "UX Design Intern (seniority mismatch - candidate is senior/lead level)",
+      "company": "Emma The Sleep Company",
+      "url": "https://to.indeed.com/aa648nyddcjh",
+      "first_seen": "2026-12-24",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "indeed-mcp"
+    },
+    "datacamp-principal-ai-engineer-ai-creator": {
+      "title": "Principal AI Engineer - AI Creator (engineering role, not design)",
+      "company": "DataCamp",
+      "url": "https://to.indeed.com/aalgw8l7kq72",
+      "first_seen": "2026-12-24",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "indeed-mcp"
+    },
+    "superdispatch-product-manager": {
+      "title": "Product Manager (non-design role)",
+      "company": "Super Dispatch",
+      "url": "https://to.indeed.com/aaf7lpnfvjkl",
+      "first_seen": "2026-12-24",
+      "fit": "low",
+      "status": "skipped",
+      "portal": "indeed-mcp"
     }
   }
 }
